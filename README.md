@@ -1,2 +1,1 @@
-# GitDemo
-Learning MERN
+Mukesh Thakkar
